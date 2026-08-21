@@ -1,4 +1,6 @@
+
 print ("Hola mundo.")
+
 
 numero = int (input ("ingrese un numero: "))
 numero2 = int(input("ingrese otro numero: "))

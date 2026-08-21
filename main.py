@@ -1,6 +1,8 @@
 print ("Hola mundo.")
-nombre =input ("ingrese su nombre:")
 
-input (f"{nombre}")
+numero = int (input ("ingrese un numero: "))
+numero2 = int(input("ingrese otro numero: "))
+
+print (f"La suma es {numero + numero2}")
 
 #prueba rama
